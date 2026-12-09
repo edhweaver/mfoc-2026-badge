@@ -8,8 +8,8 @@ This repo contains the Design Files and supporting documentation for the Maker F
 * Library.pretty\\ - contains all footprints artwork
 * Manufacturing Files
 
-  * PCB-maker-faire-badge-Rev\_X.zip - Printed Circuit Board Artwork and Fabrication Files
-  * ASSEMBLY-maker-faire-badge-Rev\_X.zip - PCB Assembly Files (Bill of Materials and Assembly Documentation)
+  * PCB-maker-faire-2026-badge-Rev\_X.zip - Printed Circuit Board Artwork and Fabrication Files
+  * ASSEMBLY-maker-faire-2026-badge-Rev\_X.zip - PCB Assembly Files (Bill of Materials and Assembly Documentation)
 * README.mk - this file
 * CHANGES.txt - Change log of modifications from prior published design as required by the CERN-OHL-S license
 * cern\_ohl\_s\_v2\_user\_guide.txt - User Guide for the CERN-OHL-S license
