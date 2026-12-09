@@ -1,0 +1,7 @@
+SPDX-FileCopyrightText: 2025 Ed Weaver <ed.h.weaver@gmail.com>
+SPDX-License-Identifier: CERN-OHL-S-2.0+
+
+## 2026-07-09 - Initial Release
+- **Modified by:** Ed Weaver
+- **Description:** Initial Revision of the MFOC 2026 Badge
+- **Relevant Files:** `maker-faire-badge.kicad_pro`, `maker-faire-badge.kicad_pcb`, `maker-faire-badge.kicad_sch`

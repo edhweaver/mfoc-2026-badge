@@ -1,0 +1,285 @@
+(footprint "TS02-66-43-BK-160-LCR-D"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "momentary / push-push button, h=15mm C&K PVA1 https://www.ckswitches.com/media/1343/pva.pdf")
+	(tags "tact sw push PVA1 DPST")
+	(property "Reference" "REF**"
+		(at 0.508 -2.54 0)
+		(layer "F.SilkS")
+		(uuid "0930d66f-7b7d-4aad-937f-9c6625072de7")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TS02-66-43-BK-160-LCR-D"
+		(at 9 0.73 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f15aeba8-00ab-457b-ae0f-3f37f421c210")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.sameskydevices.com/product/resource/ts02.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6984a5ac-3cf8-4ac7-96e5-5cab58ccd313")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Tactile Switches 6 x 6 mm, 4.3 mm Act Height, 160 gf, Black, Long Crimped, Through Hole, SPST,"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "242b8c64-dc3a-4f4b-b1da-3b0c8ea79954")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PartNumber" "TS02-66-43-BK-160-LCR-D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "421c0cd1-8240-44b8-9387-11dd12055587")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Same Sky"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66e207d1-5c15-4c9b-86ce-1fe9d0a88b01")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "SW*MEC*5G*")
+	(sheetname "/")
+	(sheetfile "maker-faire-badge.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 3.4)
+		(end 0 1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56b8a551-f4ba-42e1-a908-a642c928d2bb")
+	)
+	(fp_line
+		(start 1.15 -0.75)
+		(end 5.2 -0.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f8540e24-8c0b-4650-b3de-13a7c490ce37")
+	)
+	(fp_line
+		(start 5.3 5.25)
+		(end 0.8 5.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61ac9a41-ac4a-4823-80b3-55a45861f504")
+	)
+	(fp_line
+		(start 6 3.4)
+		(end 6 1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c7a2dfe-a1d5-42af-b79e-a634c2ef1eec")
+	)
+	(fp_circle
+		(center 3 2.25)
+		(end 3 0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "334a4047-3c2b-41ab-b3c9-59f96a400bea")
+	)
+	(fp_line
+		(start -1 -1)
+		(end 7 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ebaecfce-135f-4edd-9c03-dbcfb18567ec")
+	)
+	(fp_line
+		(start -1 5.5)
+		(end -1 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4f659663-2345-40bd-ba58-d6eb47504f7d")
+	)
+	(fp_line
+		(start 7 5.5)
+		(end -1 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "beb9b690-353f-4e06-b63c-7b5da73dcd75")
+	)
+	(fp_line
+		(start 7 5.5)
+		(end 7 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e05f4ee3-1dfc-4cae-9da9-0f76c0833163")
+	)
+	(fp_line
+		(start 0 -0.75)
+		(end 6 -0.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4fbbe87b-01ae-42d5-a414-75bd42b6520f")
+	)
+	(fp_line
+		(start 0 5.25)
+		(end 0 -0.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c5acedd3-0750-4614-97da-37bb1168ac2c")
+	)
+	(fp_line
+		(start 6 5.25)
+		(end 0 5.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "06f80118-703c-4ab0-a3b7-3ca24d923b80")
+	)
+	(fp_line
+		(start 6 5.25)
+		(end 6 -0.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "68411b90-64d1-460b-a2bb-75c4d42b550b")
+	)
+	(fp_circle
+		(center 3 2.25)
+		(end 3 0.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a644b526-3407-4f7e-ba45-61e172cdedc3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3 2.25 90)
+		(layer "F.Fab")
+		(uuid "1aa37024-2669-4414-8556-c97e7c15bbc4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 90)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2fc6d95f-23e8-42e0-9d70-009f2dce54bb")
+	)
+	(pad "2" thru_hole circle
+		(at 6 0 90)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "163c16dd-32f6-4bf8-8c77-5b1000778bb7")
+	)
+	(pad "3" thru_hole circle
+		(at 0 4.5 90)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9a3f2023-d7ed-49e9-bc6a-5e107fa639c7")
+	)
+	(pad "4" thru_hole circle
+		(at 6 4.5 90)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0891d5f1-788b-4500-a88a-0755c665a2f5")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_Push_2P1T_Toggle_CK_PVA1xxH4xxxxxxV2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

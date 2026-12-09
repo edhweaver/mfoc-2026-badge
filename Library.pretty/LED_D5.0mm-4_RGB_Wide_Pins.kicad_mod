@@ -1,0 +1,279 @@
+(footprint "LED_D5.0mm-4_RGB_Wide_Pins"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "LED, diameter 5.0mm, 4 pins, WP154A4, https://www.kingbright.com/attachments/file/psearch/000/00/00/L-154A4SUREQBFZGEW(Ver.11A).pdf")
+	(tags "LED diameter 5.0mm 2 pins diameter 5.0mm 3 pins diameter 5.0mm 4 pins RGB RGBLED")
+	(property "Reference" "REF**"
+		(at 6.985 -2.159 90)
+		(layer "F.SilkS")
+		(uuid "90a47792-870c-4018-aad2-74955ecf0ce9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PL9823-F5"
+		(at -1.397 3.429 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7fe7a1ed-a364-4c52-b91a-9426fe1e31b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://akizukidenshi.com/goodsaffix/pl9823.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b97fc629-a08a-4087-b2a7-6d011857834d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "RGB LED with integrated controller, 5mm LED package"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4555829e-254b-43b4-a591-d95d25ecc990")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PartNumber" "PL9823-F5"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d8af0dba-5d33-4cae-b56e-9ef467b96d87")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "BaiCheng"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "79117d06-fed2-4016-8b9d-8605309b04c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "LED*D5.0mm* LED*D8.0mm*")
+	(sheetname "/")
+	(sheetfile "maker-faire-badge.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0.6785 -1.545)
+		(end 0.6785 -1.08)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ca1c105-9746-405c-b77b-4f92acd9a75c")
+	)
+	(fp_line
+		(start 0.6785 1.08)
+		(end 0.6785 1.545)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90a9d30c-58b2-4cc9-9307-7011f82b5b77")
+	)
+	(fp_arc
+		(start 0.6785 -1.54483)
+		(mid 3.496956 -2.978809)
+		(end 6.026315 -1.080827)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "467e95f8-0374-4b2a-a582-a5eef7ad29d0")
+	)
+	(fp_arc
+		(start 0.983816 -1.08)
+		(mid 3.238262 -2.5)
+		(end 5.492979 -1.080429)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b16cf8f3-8292-4c34-b8cc-03c9468c3ae3")
+	)
+	(fp_arc
+		(start 5.492979 1.080429)
+		(mid 3.238262 2.5)
+		(end 0.983816 1.08)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83e97faf-99d9-4dd1-b923-8ffeb4e54d8f")
+	)
+	(fp_arc
+		(start 6.026315 1.080827)
+		(mid 3.496956 2.978808)
+		(end 0.6785 1.54483)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c1d5769-ff06-420f-bc39-1e4442ada02b")
+	)
+	(fp_line
+		(start -1.08 -3.25)
+		(end -1.08 3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "45773fd1-fe7e-4a65-9419-77f369611973")
+	)
+	(fp_line
+		(start -1.08 3.25)
+		(end 7.56 3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ce8b280e-3cbf-491e-9035-603e5a009aaa")
+	)
+	(fp_line
+		(start 7.56 -3.25)
+		(end -1.08 -3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "02ff2fcc-4b5a-455c-861a-7ca8e2a2421f")
+	)
+	(fp_line
+		(start 7.56 3.25)
+		(end 7.56 -3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7d01447a-9fdb-4ada-acf6-c48f589c61ac")
+	)
+	(fp_line
+		(start 0.7385 -1.469694)
+		(end 0.7385 1.469694)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "46e39953-b701-45eb-ac66-8dc141b1891f")
+	)
+	(fp_arc
+		(start 0.7385 -1.469694)
+		(mid 6.1385 0.000016)
+		(end 0.738484 1.469666)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43cb5f0f-f153-4919-a95c-670f0413662d")
+	)
+	(fp_circle
+		(center 3.2385 0)
+		(end 5.7385 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2711adfe-2c31-4838-93cb-086d285fd1a3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.175 0 0)
+		(layer "F.Fab")
+		(uuid "9ca92b09-cb4f-426b-b142-0cd177d4e44e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "399b70bc-eb3b-469d-95d2-f1ce133efcf7")
+	)
+	(pad "2" thru_hole circle
+		(at 2.159 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ecb93465-b96e-4294-a04a-9969cd341b64")
+	)
+	(pad "3" thru_hole circle
+		(at 4.318 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a0a911e-8496-4f82-a430-7db816b0e1fe")
+	)
+	(pad "4" thru_hole circle
+		(at 6.477 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "229447d4-2a29-4dcd-ad90-35a4bb1f4b35")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm-4_RGB_Wide_Pins.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
